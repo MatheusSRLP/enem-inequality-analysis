@@ -8,7 +8,5 @@ __pycache__/
 *.pyc
 .DS_Store
 *.zip
-outputs/figures/*
 outputs/reports/*
-!outputs/figures/.gitkeep
 !outputs/reports/.gitkeep

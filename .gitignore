@@ -1,0 +1,14 @@
+data/raw/
+*.csv
+*.xlsx
+*.parquet
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+*.zip
+outputs/figures/*
+outputs/reports/*
+!outputs/figures/.gitkeep
+!outputs/reports/.gitkeep

@@ -95,15 +95,15 @@ The South+Southeast region outperforms the North+Northeast by 50.8 points in Mat
 
 **Score distributions by school type (violin plot)**
 
-![Public vs Private](outputs/figures/02_violin_public_private.png)
+![Public vs Private](https://raw.githubusercontent.com/MatheusSRLP/enem-inequality-analysis/main/outputs/figures/02_violin_public_private.png)
 
 **Mean Math score by family income bracket**
 
-![Income vs Score](outputs/figures/02_income_math_scores.png)
+![Income vs Score](https://raw.githubusercontent.com/MatheusSRLP/enem-inequality-analysis/main/outputs/figures/02_income_math_scores.png)
 
 **State-level score × mean income rank (bubble chart)**
 
-![State Income vs Score](outputs/figures/04_state_income_vs_score.png)
+![State Income vs Score](https://raw.githubusercontent.com/MatheusSRLP/enem-inequality-analysis/main/outputs/figures/04_state_income_vs_score.png)
 
 ---
 
